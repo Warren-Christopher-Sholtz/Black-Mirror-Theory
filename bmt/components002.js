@@ -1,0 +1,3 @@
+exports.transition=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&a.length>0&&a.length===b.length&&[...a,...b].every(Number.isFinite)?Math.hypot(...a.map((x,i)=>x-b[i])):null;
+exports.closure=r=>{const v=['first','transition','conditioned','later'].map(k=>r[k]);return v.includes(false)?'open':v.every(x=>x===true)?'closed':'unknown'};
+exports.compare=(a,b,m)=>{if(!Array.isArray(a)||!Array.isArray(b)||!a.length||a.length!==b.length||![...a,...b,m].every(Number.isFinite)||m<0)return 'unknown';return a.reduce((s,x,i)=>s+x-b[i],0)/a.length>m?'incremental':'null-compatible'};

@@ -1,0 +1,1 @@
+Black Mirror Theory v0.3 reference implementation. Research reference: https://doi.org/10.5281/zenodo.25211540 . Run node runner001.js and node runner002.js from this directory. Twelve inherited deterministic synthetic fixtures; not empirical validation. Private pilot only; no software license granted.

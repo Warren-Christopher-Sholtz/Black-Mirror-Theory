@@ -1,0 +1,1 @@
+exports.qualify = r => { const v=['relevance','encounter','separation','external'].map(k=>r[k]); if(v.some(x=>x===false)) return 'excluded'; if(v.some(x=>x!==true)) return 'unknown'; return 'eligible'; };
