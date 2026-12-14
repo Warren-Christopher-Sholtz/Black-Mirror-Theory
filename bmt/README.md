@@ -17,4 +17,4 @@ node runner002.js
 The original development recorded twelve deterministic synthetic fixture matches across these two runners. These do not establish human cognitive effects, causal identification, empirical validity or superiority over ordinary learning and feedback explanations. Release preparation did not rerun fixtures.
 
 ## Rights
-Proposed public-inspection classification pending owner approval. No software license is granted. The paper's CC BY 4.0 license does not automatically extend to software. See RIGHTS.md.
+R1 public-inspection classification. No software license is granted. The paper's CC BY 4.0 license does not automatically extend to software. See the repository root RIGHTS.md.
